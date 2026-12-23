@@ -59,6 +59,14 @@
     border-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7CGAyIuH7UED1c3EyrfcsQ0W4pYWT_eCjOPa28tikB-kBkAjKcA) 29 round; 
  }
 
+.abajoderecha {
+ text-align: right;
+    font-family: Edu Australia3;
+    font-size: large;
+    padding: 5px;
+}
+
+
 
 .h1 {
     text-align: center;
